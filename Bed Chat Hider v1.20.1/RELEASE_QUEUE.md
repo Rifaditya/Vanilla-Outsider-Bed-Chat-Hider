@@ -1,6 +1,6 @@
 # Release Queue — MC 1.20.1
 
-- [ ] **1.2.0+1.20.1** (2026-10-27) - Cinematic Sleep HUD auto-fade (BL-BCH-007)
+- [x] **1.2.0+1.20.1** (2026-10-27) - Cinematic Sleep HUD auto-fade (BL-BCH-007)
 - [x] **1.1.1+1.20.1** (2026-10-27) - InBedChatScreen F1 Mode Visibility Suppression (BL-BCH-006)
 - [x] **1.1.0+1.20.1** (2026-10-24) - Mod Menu config screen, sleep vignette suppression, True Sleep collision avoidance, auto-hide chat.
 - [x] **1.0.1+1.20.1** (2026-10-12) - ModVersionGuard reflection purge & library bound alignment.
