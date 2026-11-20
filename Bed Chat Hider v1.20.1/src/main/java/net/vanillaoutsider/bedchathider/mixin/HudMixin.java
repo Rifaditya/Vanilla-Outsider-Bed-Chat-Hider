@@ -21,7 +21,8 @@ public class HudMixin {
         at = @At(
             value = "INVOKE",
             target = "Lnet/minecraft/client/player/LocalPlayer;getSleepTimer()I"
-        )
+        ),
+        require = 0
     )
     private int bedchathider$suppressSleepVignette(LocalPlayer player) {
         if (BedChatHiderSupport.shouldSuppressSleepVignette()) {
