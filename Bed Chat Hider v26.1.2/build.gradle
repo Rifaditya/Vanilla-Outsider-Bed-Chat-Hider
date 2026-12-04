@@ -153,7 +153,7 @@ afterEvaluate {
                     }
 
                     // Point 4: Modrinth App Profile mods directory
-                    File profileDir = new File("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/26.1.2/mods")
+                    File profileDir = new File("C:/Users/fmrif/AppData/Roaming/ModrinthApp/profiles/Fabric 26.1.2/mods")
                     if (profileDir.exists()) {
                         profileDir.listFiles().each { file ->
                             if (file.name.startsWith(project.archives_base_name) && file.name.endsWith(".jar") && !file.name.equals(jarFile.name)) {
