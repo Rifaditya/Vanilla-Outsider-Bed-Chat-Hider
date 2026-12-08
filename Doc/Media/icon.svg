@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <!-- VO: Bed Chat Hider | Dasik Studio Vector Icon -->
+  <rect width="128" height="128" fill="#2A2C2E"/>
+  
+  <!-- Clean geometric bed in bottom-left -->
+  <rect x="16" y="70" width="8" height="34" fill="#FFFFFF"/>
+  <rect x="80" y="80" width="8" height="24" fill="#FFFFFF"/>
+  <rect x="24" y="84" width="56" height="12" fill="#FFFFFF"/>
+  <!-- Pillow & Blanket distinction -->
+  <rect x="26" y="75" width="16" height="9" rx="1.5" fill="#A7AFB9"/>
+  <rect x="44" y="74" width="36" height="10" rx="1.5" fill="#FFFFFF"/>
+  <!-- Chat bubble with bold X cutout in top-right -->
+  <rect x="64" y="18" width="48" height="38" rx="5" fill="#FFFFFF"/>
+  <polygon points="72,56 84,56 70,68" fill="#FFFFFF"/>
+  <line x1="78" y1="28" x2="98" y2="46" stroke="#2A2C2E" stroke-width="6.5" stroke-linecap="square"/>
+  <line x1="98" y1="28" x2="78" y2="46" stroke="#2A2C2E" stroke-width="6.5" stroke-linecap="square"/>
+
+</svg>
