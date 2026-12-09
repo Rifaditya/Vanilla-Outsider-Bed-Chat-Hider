@@ -1,19 +1,15 @@
-<div align="center">
-
 <p align="center">
     <a href="https://discord.gg/EV99bgAFqb"><img src="https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"></a>
     <img src="https://img.shields.io/badge/Environment-Client_Side-success?style=for-the-badge" alt="Client Side">
     <img src="https://img.shields.io/badge/Requires-Fabric_API_%26_Dasik_Library-blue?style=for-the-badge" alt="Requires Fabric API & Dasik Library">
     <img src="https://img.shields.io/badge/Language-Java_17_to_25-orange?style=for-the-badge&logo=openjdk" alt="Java 17 to 25">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0"></a>
     <img src="https://img.shields.io/badge/Minecraft-1.20.1_to_26.3+-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1 to 26.3+">
 </p>
 
 # 🛌 Vanilla Outsider: Bed Chat Hider
 
 > **"A clean, distraction-free sleeping view with a single click."**
-
-</div>
 
 **1 Jar 1 Version Policy:** I build **1 dedicated JAR for each Minecraft version** (e.g. MC 26.3, MC 26.2, MC 26.1.2, 1.21.11, 1.21.1, 1.20.1). Please download the exact build that matches your Minecraft installation.
 
@@ -97,9 +93,9 @@ If you enjoy the **Vanilla Outsider** collection, consider supporting my work!
 | :--- | :--- |
 | **Architect** | **Dasik (Rifaditya)** |
 | **Collection** | Vanilla Outsider |
-| **License** | GPLv3 |
-| **Source Code** | [GitHub Repository](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider) |
-| **Issue Tracker** | [GitHub Issues](https://github.com/Rifaditya/Vanilla-Outsider-Bed-Chat-Hider/issues) |
+| **License** | [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/) |
+| **Source Code** | Available on direct request via [Discord](https://discord.gg/EV99bgAFqb) or email (`dasikigaijinn.dev@gmail.com`) |
+| **Issue Tracker** | [Discord Support](https://discord.gg/EV99bgAFqb) |
 
 > [!IMPORTANT]
 > **Modpack Permissions:** You are fully welcome to include this mod in any modpack on any platform! However, the mod file must be downloaded directly through official distribution channels (**Modrinth** or **CurseForge**). Re-uploading, mirroring, or redistributing the original mod JAR to third-party mirror sites, scraper portals, or unauthorized launchers is strictly prohibited.
