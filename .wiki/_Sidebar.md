@@ -229,4 +229,4 @@
 </details>
 
 ---
-<div align="center"><small><b>Dasik (Rifaditya)</b> | GPLv3</small></div>
+<div align="center"><small><b>Dasik (Rifaditya)</b> | DSRL v1.0</small></div>
