@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.bedchathider;
 
 import com.google.gson.JsonArray;
@@ -29,8 +28,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * - Reflection hygiene & Anti-Unmapped Reflection Law enforcement (zero raw Class.forName in production sources/bytecode).
  */
 public class BedChatHiderSidednessContractTest {
-
-    private static final String EXPECTED_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
 
     // Testing Policy §4: Dynamic Bytecode Scanner Constant Pool Inlining Guard
     // Search tokens constructed dynamically from byte arrays prevent compiler constant-pool inlining & self-matching
@@ -73,8 +70,8 @@ public class BedChatHiderSidednessContractTest {
                     List<String> lines = Files.readAllLines(file, StandardCharsets.UTF_8);
                     assertFalse(lines.isEmpty(), "Java source file must not be empty: " + file);
                     String line1 = lines.get(0).trim();
-                    assertEquals(EXPECTED_LICENSE_HEADER, line1,
-                            "Missing or invalid GPLv3 license header on line 1 in: " + file.toString().replace('\\', '/'));
+                    assertFalse((line1).startsWith("// Copyright") || (line1).contains("GNU GPLv3"),
+                            "Stale per-file copyright/license header on line 1 in: " + file.toString().replace('\\', '/'));
                 }
             }
         }
